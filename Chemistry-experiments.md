@@ -13,9 +13,6 @@ This app allows you to :
 * File storage  
  
  
-*** 
- 
- 
 The features of the app: 
 * Easy to use  
 * User-friendly interface  
