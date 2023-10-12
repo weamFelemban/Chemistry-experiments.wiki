@@ -28,4 +28,8 @@ The features of the app:
  
 # Example 
  
-<img src= "https://github.com/weamFelemban/Chemistry-experiments/assets/119811267/e5337b89-dfc4-4c94-9d5f-946f69125d30" width = "400" height="500">
+<img src= "https://github.com/weamFelemban/Chemistry-experiments/assets/119811267/e5337b89-dfc4-4c94-9d5f-946f69125d30" width = "300" height="400">
+
+<img src= "(https://github.com/weamFelemban/Chemistry-experiments/assets/119811267/c33945b9-1a53-4240-b287-b0e57dc1af0b" width = "300" height="400">
+
+
