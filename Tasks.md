@@ -33,12 +33,16 @@ You want to add a new Experiment name "water experiment" :
 1. Click on the button (file) to show the menu 
 <img src= "https://github.com/weamFelemban/Chemistry-experiments/assets/119811267/eedf9c20-6e3a-4fa4-b201-e8f17a5079b6" width = "150" height="250">
 
+
 2. Click on the option "Add new Experiment"
 <img src= "https://github.com/weamFelemban/Chemistry-experiments/assets/119811267/6db22df7-92d4-4d2f-a88c-27d62d3c70e2" width = "150" height="250">
 
+
 3. A page will show you to the virtual lab 
-4. Choose the tools and select elements, then test the Experiment and save it.
 <img src= "https://github.com/weamFelemban/Chemistry-experiments/assets/119811267/8c3b1bc9-6792-4dd4-9a2e-a8b405c6bfd3" width = "150" height="250">
+
+
+4. Choose the tools and select elements, then test the Experiment and save it.
 
 
 
